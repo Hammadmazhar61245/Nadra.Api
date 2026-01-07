@@ -1,0 +1,6 @@
+@Nadra.Api_HostAddress = http://localhost:5240
+
+GET {{Nadra.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
